@@ -30,7 +30,7 @@
 
 #show: document.with("route/sikora.pdf")
 
-#title[Route Sikora]
+#title[Route Sikora (v2)]
 
 #let station-segment(idx, (line: prev-line), (station,), (line: next-line)) = [
   #pagebreak()
